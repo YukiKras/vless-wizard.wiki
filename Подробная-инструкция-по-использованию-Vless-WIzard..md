@@ -19,7 +19,7 @@
 
 На первом шаге скопируйте и вставьте данные для подключения к серверу по SSH, в случае [Aéza](https://aeza.net/) их можно взять из страницы услуги.
 
-<img width="1127" height="920" alt="msedge_InVZ5A74Lx" src="https://github.com/user-attachments/assets/08f06641-273e-422b-8c16-e376fb318309" />
+<img width="1122" height="918" alt="msedge_InVZ5A74Lx" src="https://github.com/user-attachments/assets/6c587984-d77a-4bc5-b13a-e94ab04ca014" />
 
 Далее если отсутствует 3x-ui панель она будет установлена
 
