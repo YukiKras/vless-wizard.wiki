@@ -30,6 +30,7 @@
 
 Далее вам необходимо будет ввести данные доступа к 3x-ui панель, если она у вас уже установлена, то узнать в случае [Aéza](https://aeza.net/) данные доступа можно следуя [этой инструкции](https://wiki.aeza.net/aezawiki/razvertyvanie-proksi-protokola-vless-s-pomoshyu-3x-ui#id-2.-vkhod-v-panel-3x-ui-i-sozdanie-klyucha-polzovatelya), после ввода данных доступа к 3x-ui панели нужно нажать на "Next"
 Если установка 3x-ui панели была осуществлена только что утилитой, то они будут уже введены, вам достаточно будет нажать на "Next"
+
 <img width="502" height="532" alt="main_IjFaDAYJdx" src="https://github.com/user-attachments/assets/8643e8f8-ff69-42a5-984c-1798573b5b2d" />
 
 # Настройка Vless
