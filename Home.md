@@ -44,3 +44,20 @@
 
 Если у вас он не заработал, то нажмите на "Перенастроить (VPN) Vless" и скопируйте и проверьте Vless ключ снова
 <img width="502" height="532" alt="main_gt9UuvYR8r" src="https://github.com/user-attachments/assets/f4b3ae7c-6fb4-4d57-baac-01c022a8a329" />
+
+# Часто задаваемы вопросы (FAQ)
+
+## Ошибка API, что делать?
+При появлении данной ошибки:
+
+<img width="502" height="211" alt="изображение" src="https://github.com/user-attachments/assets/c9866cb7-8add-4e56-acc0-1c86f8189e85" />
+
+Вам нужно нажать на "Yes"
+
+<img width="502" height="211" alt="изображение" src="https://github.com/user-attachments/assets/760f79f3-b54e-433a-bb3e-e33c9fa5f1d7" />
+
+И согласиться на переустановку 3x-ui панели нажатием на кнопку "Yes"
+
+<img width="502" height="532" alt="изображение" src="https://github.com/user-attachments/assets/daa3d8de-8bee-4f1d-8286-7741e7b30445" />
+
+После чего она будет переустановлена и вы сможете продолжить её настройку
