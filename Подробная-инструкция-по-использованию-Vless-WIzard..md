@@ -64,10 +64,10 @@
 
 Вам нужно нажать на "Yes"
 
-<img width="502" height="211" alt="изображение" src="https://github.com/user-attachments/assets/760f79f3-b54e-433a-bb3e-e33c9fa5f1d7" />
+<img width="484" height="227" alt="main_4QVXMQukIx" src="https://github.com/user-attachments/assets/2e7922e6-073f-4a11-897c-d680a3263cef" />
 
 И согласиться на переустановку 3x-ui панели нажатием на кнопку "Yes"
 
-<img width="484" height="227" alt="main_4QVXMQukIx" src="https://github.com/user-attachments/assets/2e7922e6-073f-4a11-897c-d680a3263cef" />
+<img width="502" height="532" alt="main_semEYxUzUH" src="https://github.com/user-attachments/assets/55be80b2-1bf1-4ef3-8c11-7bde2233ffe0" />
 
 После чего она будет переустановлена и вы сможете продолжить её настройку
