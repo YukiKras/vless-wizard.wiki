@@ -21,7 +21,9 @@
 
 <img width="1120" height="915" alt="main_94WjiqOfZR" src="https://github.com/user-attachments/assets/30651074-a7b4-42de-ac6e-160d5d206620" />
 
-Далее если отсутствует 3x-ui панель она будет установлена
+Далее если отсутствует 3x-ui панель она будет предложен её установить, нужно согласиться
+
+<img width="558" height="582" alt="main_jIRkrvKyXp" src="https://github.com/user-attachments/assets/8930d547-0042-4098-a546-1f6730d63bca" />
 
 <img width="502" height="532" alt="main_cJKIWJkyRh" src="https://github.com/user-attachments/assets/0667b6bc-2b20-4c60-8313-6dc98d8ee00a" />
 
@@ -32,6 +34,10 @@
 Если установка 3x-ui панели была осуществлена только что утилитой, то они будут уже введены, вам достаточно будет нажать на "Next"
 
 <img width="502" height="532" alt="main_IjFaDAYJdx" src="https://github.com/user-attachments/assets/8643e8f8-ff69-42a5-984c-1798573b5b2d" />
+
+Далее при желании вы можете сохранить резервную копию настроек 3x-ui
+
+<img width="558" height="582" alt="изображение" src="https://github.com/user-attachments/assets/67927163-2163-4886-b26b-0900d3cdd21f" />
 
 # Настройка Vless
 Если вы ввели всё верно, то вам достаточно будет тут нажать на "Настроить (VPN) Vless"
@@ -48,9 +54,13 @@
 # Часто задаваемы вопросы (FAQ)
 
 ## Ошибка API, что делать?
+
+Что она означает?
+Разработчик 3x-ui довольно часто меняет API, утилита на данный момент умеет работать лишь с некоторыми версиями 3x-ui
+ 
 При появлении данной ошибки:
 
-<img width="502" height="211" alt="изображение" src="https://github.com/user-attachments/assets/c9866cb7-8add-4e56-acc0-1c86f8189e85" />
+<img width="484" height="227" alt="изображение" src="https://github.com/user-attachments/assets/b7d14861-7dde-494f-b2cb-8da4d47aa711" />
 
 Вам нужно нажать на "Yes"
 
@@ -58,6 +68,6 @@
 
 И согласиться на переустановку 3x-ui панели нажатием на кнопку "Yes"
 
-<img width="502" height="532" alt="изображение" src="https://github.com/user-attachments/assets/daa3d8de-8bee-4f1d-8286-7741e7b30445" />
+<img width="484" height="227" alt="main_4QVXMQukIx" src="https://github.com/user-attachments/assets/2e7922e6-073f-4a11-897c-d680a3263cef" />
 
 После чего она будет переустановлена и вы сможете продолжить её настройку
