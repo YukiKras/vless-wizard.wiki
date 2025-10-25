@@ -19,7 +19,7 @@
 
 На первом шаге скопируйте и вставьте данные для подключения к серверу по SSH, в случае [Aéza](https://aeza.net/) их можно взять из страницы услуги.
 
-<img width="1122" height="918" alt="msedge_InVZ5A74Lx" src="https://github.com/user-attachments/assets/6c587984-d77a-4bc5-b13a-e94ab04ca014" />
+<img width="1120" height="915" alt="main_94WjiqOfZR" src="https://github.com/user-attachments/assets/30651074-a7b4-42de-ac6e-160d5d206620" />
 
 Далее если отсутствует 3x-ui панель она будет установлена
 
@@ -28,7 +28,7 @@
 После установки вы можете сохранить себе данные для входа в 3x-ui панель после чего нажмите на "Next"
 <img width="502" height="532" alt="main_0vtfGrHQ19" src="https://github.com/user-attachments/assets/a4c5b295-1006-49cb-9ff8-009c6b5754dd" />
 
-Далее вам необходимо будет ввести данные доступа к 3x-ui панель, если она у вас была до этого установлена их узнать в случае [Aéza](https://aeza.net/) можно следуя [этой инструкции](https://wiki.aeza.net/aezawiki/razvertyvanie-proksi-protokola-vless-s-pomoshyu-3x-ui#id-2.-vkhod-v-panel-3x-ui-i-sozdanie-klyucha-polzovatelya) и нажать на "Next"
+Далее вам необходимо будет ввести данные доступа к 3x-ui панель, если она у вас уже установлена, то узнать в случае [Aéza](https://aeza.net/) данные доступа можно следуя [этой инструкции](https://wiki.aeza.net/aezawiki/razvertyvanie-proksi-protokola-vless-s-pomoshyu-3x-ui#id-2.-vkhod-v-panel-3x-ui-i-sozdanie-klyucha-polzovatelya), после ввода данных доступа к 3x-ui панели нужно нажать на "Next"
 Если установка 3x-ui панели была осуществлена только что утилитой, то они будут уже введены, вам достаточно будет нажать на "Next"
 <img width="502" height="532" alt="main_IjFaDAYJdx" src="https://github.com/user-attachments/assets/8643e8f8-ff69-42a5-984c-1798573b5b2d" />
 
